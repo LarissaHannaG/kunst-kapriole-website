@@ -48,7 +48,9 @@ img,svg{max-width:100%}
 .nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:3px solid transparent}
 .nav a[aria-current=page]{border-color:var(--tang)}
 .head .cta{justify-self:end}
+main{padding-top:28px}
 @media(max-width:720px){
+  main{padding-top:16px}
   .head{grid-template-columns:1fr auto;padding:16px 16px 12px}
   .logo{font-size:38px;grid-row:1}.head .cta{grid-row:1}
   .nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:.08em;border-top:1.5px solid var(--ink)}
