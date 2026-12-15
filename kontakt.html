@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Kunst Kapriole</title>
+<meta name="claude:search" content="Kontaktseite von Kunst Kapriole mit E-Mail, Telefon, Ort und einem Anfrageformular für Museen und Institutionen. Darunter vier Schritte von der Anfrage bis zur Umsetzung. Cremefarbene Karten auf blau gestreiftem Grund.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.k{padding:clamp(48px,7vw,88px) 0}
+.k .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.k .card{flex:1 1 380px;display:flex;flex-direction:column;gap:16px}
+.k form.card{flex:1.3 1 460px}
+.k .script{transform:rotate(-2deg)}
+.cl{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cl li>*{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:52px;padding:10px 18px;border-radius:16px;text-decoration:none;font-size:17px}
+.cl b{font-size:12px;letter-spacing:.14em;width:68px;text-transform:uppercase}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.f input,.f select,.f textarea{width:100%;min-height:50px;border-radius:14px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);padding:12px 16px;font:16px var(--sans)}
+.f textarea{resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5}
+.ok input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--pers);flex:none}
+.err{color:var(--pers);font-size:14px;font-weight:700;min-height:1em}
+#done{display:none;background:var(--sea);border-radius:18px;padding:18px;font-size:16px;line-height:1.55}
+#done.on{display:block}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+.steps li{background:var(--paper);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.steps .n{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:24px var(--bagel)}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Zum Inhalt springen</a>
+<header class="head"><nav class="nav" aria-label="Hauptnavigation"><a href="leistungen.html">Leistungen</a><a href="ueber-mich.html">Über mich</a><a href="honorare.html">Honorare</a></nav><a class="logo" href="index.html" aria-label="Kunst Kapriole – zur Startseite">Kunst<br>Kapriole</a><a class="btn line cta" href="kontakt.html" aria-current=page>Kontakt</a></header>
+<main id="main">
+<section class="k stripes"><div class="wrap">
+<div class="card"><span class="eyebrow o">Kontakt</span><h1>Lassen Sie uns sprechen.</h1><div class="script">Ich freue mich auf Ihre Nachricht.</div>
+<div style="font-size:18px;line-height:1.5"><b>Hanna Pongratz</b><br>Kunsthistorikerin M.A. · Museumspädagogin<br>Büro für Kunst- und Kulturvermittlung</div>
+<ul class="cl"><li><a href="mailto:XXX" style="background:var(--butter)"><b>E-Mail</b>XXX</a></li>
+<li><a href="tel:XXX" style="background:var(--sea)"><b>Telefon</b>XXX</a></li>
+<li><div style="background:var(--blush)"><b>Ort</b>XXX</div></li></ul></div>
+<form class="card" id="form" novalidate>
+<h2 style="font-size:clamp(32px,3.4vw,44px)">Anfrage senden</h2>
+<div class="two"><div class="f"><label for="k-name">Name</label><input id="k-name" name="name" autocomplete="name" required></div>
+<div class="f"><label for="k-org">Museum / Institution</label><input id="k-org" name="org" autocomplete="organization"></div></div>
+<div class="f"><label for="k-mail">E-Mail</label><input id="k-mail" name="mail" type="email" autocomplete="email" required></div>
+<div class="f"><label for="k-topic">Worum geht es?</label><select id="k-topic" name="topic"><option value="">Bitte wählen</option><option>Führung oder museumspädagogisches Programm</option><option>Neues Führungs- oder Workshopkonzept</option><option>Kreativer Workshop oder Ferienprogramm</option><option>Kooperation mit Schule oder Kita</option><option>Kommunikation &amp; Öffentlichkeitsarbeit</option><option>Netzwerkaufbau &amp; Besucherbindung</option><option>Etwas anderes</option></select></div>
+<div class="f"><label for="k-msg">Ihre Nachricht</label><textarea id="k-msg" name="msg" rows="5" required></textarea></div>
+<div class="ok"><input id="k-ok" type="checkbox" required><label for="k-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung der Anfrage einverstanden.</label></div>
+<p class="err" id="err" role="alert"></p>
+<div><button class="btn" type="submit">Nachricht senden</button></div>
+<div id="done" role="status"></div>
+</form>
+</div></section>
+<section class="wrap" style="padding:88px 24px 96px"><div class="sec-head stack" style="gap:10px"><span class="eyebrow">So läuft es ab</span><h2>Von der Anfrage zum Programm</h2></div><ol class="steps"><li><span class="n" style="background:#F6DE8D">1</span><h3>Anfrage</h3><p style="font-size:16px">Sie schreiben mir kurz, worum es geht: Haus, Zielgruppe, Zeitraum.</p></li><li><span class="n" style="background:#BBD2EC">2</span><h3>Abstimmung</h3><p style="font-size:16px">Wir klären gemeinsam, was zu Sammlung, Zielgruppen und Ressourcen passt.</p></li><li><span class="n" style="background:#BFE3D2">3</span><h3>Vereinbarung</h3><p style="font-size:16px">Aufgaben, Vergütung, Materialien und Nutzungsrechte werden vorab transparent festgehalten.</p></li><li><span class="n" style="background:#F7C6C0">4</span><h3>Umsetzung</h3><p style="font-size:16px">Durchführung, Konzeption, Koordination und Kommunikation – einzeln oder kombiniert.</p></li></ol></section>
+<script>
+{
+const f=document.getElementById('form'),err=document.getElementById('err'),done=document.getElementById('done');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('k-name')||!v('k-mail')||!v('k-msg')){err.textContent='Bitte Name, E-Mail und Nachricht ausfüllen.';return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('k-mail'))){err.textContent='Bitte eine gültige E-Mail-Adresse angeben.';return}
+  if(!document.getElementById('k-ok').checked){err.textContent='Bitte der Datenschutzerklärung zustimmen.';return}
+  err.textContent='';
+  const t=document.getElementById('k-topic'),topic=t.value?t.options[t.selectedIndex].text:'Anfrage';
+  const body='Name: '+v('k-name')+'\nInstitution: '+v('k-org')+'\nE-Mail: '+v('k-mail')+'\nThema: '+topic+'\n\n'+v('k-msg');
+  const href='mailto:XXX?subject='+encodeURIComponent('Anfrage: '+topic)+'&body='+encodeURIComponent(body);
+  done.textContent='';
+  const p=document.createElement('p');p.textContent='Fast geschafft: Ihre Nachricht ist vorbereitet. Bitte senden Sie sie über Ihr E-Mail-Programm an XXX.';
+  const a=document.createElement('a');a.href=href;a.className='btn';a.style.marginTop='12px';a.textContent='E-Mail öffnen';
+  done.append(p,a);done.classList.add('on');
+});
+}
+</script>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="top">
+<div><a class="logo" href="index.html" aria-label="Kunst Kapriole – zur Startseite">Kunst<br>Kapriole</a><div class="script">Wo Kunst lebendig wird.</div></div>
+<address><span class="eyebrow">Kontakt</span><b>Hanna Pongratz</b><span>Kunsthistorikerin M.A. · Museumspädagogin</span>
+<a href="mailto:XXX">XXX</a><a href="tel:XXX">XXX</a><span>XXX</span></address>
+</div>
+<div class="bottom"><span>© 2026 Hanna Pongratz · Büro für Kunst- und Kulturvermittlung</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
+</div></footer>
+</body>
+</html>
